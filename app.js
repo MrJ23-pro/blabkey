@@ -1,19 +1,7 @@
-/* PUT THE DOWNLOAD LINK HERE once the DMG is ready: a full address, or a file
-   placed next to this script, such as "Blabkey.dmg".
-   Empty: every button says "coming soon" and leads to the question about it.
-   Filled in: every button becomes a real download button. */
-const DOWNLOAD_URL = "https://github.com/MrJ23-pro/blabkey/releases/download/v0.2.1/Blabkey-0.2.1.dmg";
-
 {
   const $ = (s, el = document) => el.querySelector(s), all = s => [...document.querySelectorAll(s)];
   const T = JSON.parse($("#text").textContent);
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  if (DOWNLOAD_URL) {
-    const url = new URL(DOWNLOAD_URL, document.currentScript.src).href;
-    for (const a of all("[data-get]")) { a.href = url; a.textContent = a.dataset.get; }
-    for (const q of all("[data-soon]")) q.remove();
-  }
 
   for (const w of all(".wave")) w.innerHTML = Array.from({ length: 14 }, (_, i) =>
     `<s style="animation-delay:-${(i * 37 % 14) / 10}s;animation-duration:${.45 + (i * 5 % 7) / 14}s"></s>`).join("");
