@@ -2,7 +2,7 @@
    placed next to this script, such as "Blabkey.dmg".
    Empty: every button says "coming soon" and leads to the question about it.
    Filled in: every button becomes a real download button. */
-const DOWNLOAD_URL = "";
+const DOWNLOAD_URL = "https://github.com/MrJ23-pro/blabkey/releases/download/v0.2.1/Blabkey-0.2.1.dmg";
 
 {
   const $ = (s, el = document) => el.querySelector(s), all = s => [...document.querySelectorAll(s)];
