@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Blabkey, la dictée vocale gratuite pour Mac</title>
+<meta name="claude:search" content="Website for Blabkey, a free voice dictation app for Mac: a one-page product landing page in black and white, in English and French. Visitors press a big command key to play a dictation demo, try the app's look, and read about privacy, requirements and common questions.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Maintiens une touche, parle, relâche. Blabkey écrit ce que tu as dit dans l’appli que tu utilises. Gratuit, sans compte, et ta voix reste sur ton Mac.">
+<meta property="og:title" content="Blabkey, la dictée vocale gratuite pour Mac">
+<meta property="og:description" content="Maintiens une touche, parle, relâche. Blabkey écrit ce que tu as dit dans l’appli que tu utilises. Gratuit, sans compte, et ta voix reste sur ton Mac.">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://mrj23-pro.github.io/blabkey/fr/">
+<meta property="og:url" content="https://mrj23-pro.github.io/blabkey/fr/">
+<meta property="og:image" content="https://mrj23-pro.github.io/blabkey/share.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" hreflang="en" href="https://mrj23-pro.github.io/blabkey/">
+<link rel="alternate" hreflang="fr" href="https://mrj23-pro.github.io/blabkey/fr/">
+<link rel="alternate" hreflang="x-default" href="https://mrj23-pro.github.io/blabkey/">
+<link rel="icon" type="image/svg+xml" href="../logo.svg">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<a class="sr skip" href="#main">Aller au contenu</a>
+<header class="wrap">
+<nav>
+<a class="brand" href="#main"><span class="logo" aria-hidden="true"></span>Blabkey</a>
+<a class="sec" href="#clean">Texte propre</a>
+<a class="sec" href="#yours">Personnaliser</a>
+<a class="sec" href="#privacy">Vie privée</a>
+<a class="sec" href="#questions">Questions</a>
+<a class="sec" href="#code">Code</a>
+<a href="../index.html" hreflang="en" lang="en" aria-label="English version">EN</a>
+<a class="btn small" href="#download" data-get="Télécharger">Bientôt</a>
+</nav>
+</header>
+<main id="main">
+<section class="wrap hero">
+<h1><span class="sr">Vas-y, blablate.</span><span aria-hidden="true"><span id="out">Vas-y, blablate.</span><span class="caret"></span></span></h1>
+<div class="pitch">
+<p class="lead">Blabkey, c’est la dictée vocale pour Mac. Maintiens une touche, parle, relâche : le texte s’écrit là où est ton curseur.</p>
+<div class="btns"><a class="btn" href="#download" data-get="Télécharger pour Mac">Bientôt disponible sur Mac</a><a class="btn line" href="https://github.com/MrJ23-pro/blabkey">Voir le code</a></div>
+<p class="note">Gratuit, sans compte. Pour les Mac avec une puce Apple, sous macOS 26 ou plus récent. <a href="#install">Comment l’ouvrir la première fois</a></p>
+</div>
+<div class="stage">
+<button class="key" id="key" type="button" aria-label="Essayer la démo : maintiens cette touche, puis relâche"><i><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3"/></svg><b>command</b></i></button>
+<div class="under"><p class="note">Maintiens cette touche, puis relâche.<br>C’est une démo : ton micro reste éteint.</p><div class="bar"><span class="wave" aria-hidden="true"></span><span id="heard"></span></div></div>
+<p class="sr" id="said" aria-live="polite"></p>
+</div>
+</section>
+
+<section class="band invert" id="clean"><div class="wrap">
+<h2>Tu t’emmêles. Pas lui.</h2>
+<p class="lead" style="margin-top:24px">Blabkey retire les « euh » et les répétitions. Quand tu te corriges, il garde la version que tu voulais dire.</p>
+<dl class="pairs">
+<div><dt><span class="sr">Ce que tu dis: </span>Je voudrais, <del>euh,</del> partir demain.</dt><dd><span class="sr">Ce qui s’écrit: </span>Je voudrais partir demain.</dd></div>
+<div><dt><span class="sr">Ce que tu dis: </span>On se voit <del>mardi, non pardon,</del> mercredi matin.</dt><dd><span class="sr">Ce qui s’écrit: </span>On se voit mercredi matin.</dd></div>
+<div><dt><span class="sr">Ce que tu dis: </span><del>Est-ce que tu,</del> est-ce que tu peux venir ?</dt><dd><span class="sr">Ce qui s’écrit: </span>Est-ce que tu peux venir ?</dd></div>
+<div><dt><span class="sr">Ce que tu dis: </span>Bonjour Paul, <del>à la ligne,</del> merci pour ton message.</dt><dd><span class="sr">Ce qui s’écrit: </span>Bonjour Paul
+Merci pour ton message.</dd></div>
+</dl>
+<p class="note">Le nettoyage et les commandes vocales marchent en français et en anglais. Ce sont des règles simples : une phrase très emmêlée peut encore passer. Tu peux les désactiver.</p>
+</div></section>
+
+<section class="band wrap" id="moves">
+<h2>Une touche. Trois gestes.</h2>
+<div class="moves">
+<div><div class="caps" aria-hidden="true"><span class="cap down"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3"/></svg></span></div><h3>Maintiens pour parler</h3><p>Garde ⌘ droite enfoncée pendant que tu parles. Relâche, le texte apparaît.</p></div>
+<div><div class="caps" aria-hidden="true"><span class="cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3"/></svg></span><span class="cap"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 6v12a3 3 0 1 0 3-3H6a3 3 0 1 0 3 3V6a3 3 0 1 0-3 3h12a3 3 0 1 0-3-3"/></svg></span></div><h3>Deux appuis, mains libres</h3><p>Parle aussi longtemps que tu veux, puis appuie encore une fois pour finir.</p></div>
+<div><div class="caps" aria-hidden="true"><span class="cap"><b>esc</b></span></div><h3>Échap pour oublier</h3><p>Tu as changé d’avis ? Rien ne s’écrit.</p></div>
+</div>
+</section>
+
+<section class="band wrap yours" id="yours" style="border-top:1px solid var(--line)">
+<div>
+<h2>Fais-en la tienne</h2>
+<p class="lead">Noire, blanche et discrète. Essaie ici : change un réglage et regarde le Mac.</p>
+<fieldset><legend>Touche</legend><div class="seg"><label><input type="radio" name="shortcut" id="shortcut-0" value="⌘ droite" checked><span>⌘ droite</span></label><label><input type="radio" name="shortcut" id="shortcut-1" value="🌐 fn"><span>fn</span></label><label><input type="radio" name="shortcut" id="shortcut-2" value="⌃ Espace"><span>⌃ Espace</span></label></div></fieldset>
+<fieldset><legend>Logo</legend><div class="seg"><label><input type="radio" name="mark" id="mark-0" value="mouth" checked><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M27 14H73Q84 14 87 25L95 70Q97 86 82 86H18Q3 86 5 70L13 25Q16 14 27 14ZM24 34Q50 41 76 34Q81 33 80.500 39Q76 75 50 75Q24 75 19.500 39Q19 33 24 34Z"/></svg><span class="sr" style="min-width:0;min-height:0;padding:0">Bouche</span></span></label><label><input type="radio" name="mark" id="mark-1" value="bubble"><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M30 6H70A22 22 0 0 1 92 28V54A22 22 0 0 1 70 76H48L27 94V76A19 22 0 0 1 8 54V28A22 22 0 0 1 30 6ZM27.5 36.5a4.5 4.5 0 0 1 9 0v9a4.5 4.5 0 0 1-9 0ZM45.5 25.5a4.5 4.5 0 0 1 9 0v31a4.5 4.5 0 0 1-9 0ZM63.5 32.5a4.5 4.5 0 0 1 9 0v17a4.5 4.5 0 0 1-9 0Z"/></svg><span class="sr" style="min-width:0;min-height:0;padding:0">Bulle</span></span></label><label><input type="radio" name="mark" id="mark-2" value="key"><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M30 6H70A24 24 0 0 1 94 30V70A24 24 0 0 1 70 94H30A24 24 0 0 1 6 70V30A24 24 0 0 1 30 6ZM31 15H69A16 16 0 0 1 85 31V69A16 16 0 0 1 69 85H31A16 16 0 0 1 15 69V31A16 16 0 0 1 31 15ZM30 45a4 4 0 0 1 8 0v10a4 4 0 0 1-8 0ZM46 35a4 4 0 0 1 8 0v30a4 4 0 0 1-8 0ZM62 42a4 4 0 0 1 8 0v16a4 4 0 0 1-8 0Z"/></svg><span class="sr" style="min-width:0;min-height:0;padding:0">Touche</span></span></label><label><input type="radio" name="mark" id="mark-3" value="wave"><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M4.5 42.5a5.5 5.5 0 0 1 11 0v15a5.5 5.5 0 0 1-11 0ZM24.5 26.5a5.5 5.5 0 0 1 11 0v47a5.5 5.5 0 0 1-11 0ZM44.5 11.5a5.5 5.5 0 0 1 11 0v77a5.5 5.5 0 0 1-11 0ZM64.5 32.5a5.5 5.5 0 0 1 11 0v35a5.5 5.5 0 0 1-11 0ZM84.5 44.5a5.5 5.5 0 0 1 11 0v11a5.5 5.5 0 0 1-11 0Z"/></svg><span class="sr" style="min-width:0;min-height:0;padding:0">Onde</span></span></label><label><input type="radio" name="mark" id="mark-4" value="letter"><span><svg viewBox="0 0 100 100" aria-hidden="true"><path d="M32 6H68A26 26 0 0 1 94 32V68A26 26 0 0 1 68 94H32A26 26 0 0 1 6 68V32A26 26 0 0 1 32 6ZM35 27H53C64 27 70 32 70 39.500C70 44.500 67.500 48 63 49.500C68.500 51 72 55 72 60.500C72 68.500 65.500 73 54.500 73H35ZM45 35V46H52C57 46 60 44 60 40.500C60 37 57 35 52 35ZM45 53.500V65H53.500C59 65 61.500 63 61.500 59.200C61.500 55.500 59 53.500 53.500 53.500Z"/></svg><span class="sr" style="min-width:0;min-height:0;padding:0">Lettre</span></span></label></div></fieldset>
+<fieldset><legend>Thème</legend><div class="seg"><label><input type="radio" name="theme" id="theme-0" value="light" checked><span>Clair</span></label><label><input type="radio" name="theme" id="theme-1" value="dark"><span>Sombre</span></label></div></fieldset>
+<fieldset><legend>Barre de dictée</legend><div class="seg"><label><input type="radio" name="bar" id="bar-0" value="black" checked><span>Noire</span></label><label><input type="radio" name="bar" id="bar-1" value="white"><span>Blanche</span></label></div></fieldset>
+<fieldset><legend>Position</legend><div class="seg"><label><input type="radio" name="pos" id="pos-0" value="bottom" checked><span>En bas</span></label><label><input type="radio" name="pos" id="pos-1" value="top"><span>En haut</span></label></div></fieldset>
+<p class="note">Dans l’appli, tu peux aussi mettre ta propre image comme logo, et créer un dictionnaire pour les noms mal compris. Ceci est un aperçu redessiné de l’appli.</p>
+</div>
+<div class="mac" aria-hidden="true">
+<div class="menu"><svg viewBox="0 0 100 100" data-mark></svg><span>9:41</span></div>
+<div class="win"><div class="side"><strong><svg viewBox="0 0 100 100" data-mark></svg>Blabkey</strong><span>Accueil</span><span>Dictionnaire</span><span>Historique</span><span>Personnaliser</span><span>Réglages</span></div>
+<div class="main"><strong>Parle, ça s’écrit.</strong><p>Maintiens <kbd id="mackey"></kbd> parle, puis relâche.</p><small>Double appui pour garder les mains libres. Échap pour annuler.</small><div>On se voit mercredi matin.</div></div></div>
+<div class="dbar"><span class="wave"></span></div>
+</div>
+</section>
+
+<section class="band invert" id="privacy"><div class="wrap">
+<div class="stay">
+<div><h2>Ta voix reste sur ton Mac.</h2><p class="lead" style="margin-top:28px">La reconnaissance vocale d’Apple tourne directement sur ton ordinateur. Il n’y a pas de serveur Blabkey où envoyer ta voix.</p></div>
+<ul><li><strong>Le son n’est jamais enregistré.</strong> Il devient du texte, puis il disparaît.</li><li><strong>Ton historique est à toi.</strong> Les 200 dernières dictées restent sur ton Mac. Efface-les ou désactive-le.</li><li><strong>Ton presse-papiers revient.</strong> Blabkey colle le texte, puis remet ce que tu avais copié.</li></ul>
+</div>
+<div class="nums"><p><b>0 %</b>de processeur au repos</p><p><b>13 Mo</b>de mémoire au repos</p><p><b>1,2 s</b>de calcul pour 16 s de voix</p></div>
+<p class="note">Mesuré sur un seul Mac avec la version 0.2. Les deux valeurs au repos sont prises fenêtre fermée. Chez toi, ça peut varier.</p>
+</div></section>
+
+<section class="band wrap" id="install">
+<h2>La première ouverture</h2>
+<p class="lead" style="margin-top:24px">Ton Mac va afficher un avertissement. Blabkey n’est pas inscrite au programme développeur payant d’Apple : Apple ne l’a donc pas contrôlée et ne peut pas s’en porter garant. À toi de voir si tu lui fais confiance ; si oui, tu l’autorises une fois par version.</p>
+<ol class="steps"><li><h3>Installe-la</h3><p>Ouvre le fichier DMG et glisse Blabkey dans Applications.</p></li><li><h3>Essaie de l’ouvrir</h3><p>macOS la bloque. Ferme l’avertissement sans cliquer sur « Placer dans la corbeille ».</p></li><li><h3>Autorise-la</h3><p>Dans l’heure, va dans Réglages Système, Confidentialité et sécurité, descends jusqu’à Sécurité et clique sur « Ouvrir quand même ». Confirme avec ton mot de passe ou Touch ID.</p></li><li><h3>Prépare-la</h3><p>Dans Blabkey, autorise le micro et l’accessibilité, puis télécharge ta langue.</p></li></ol>
+<p class="note"><a href="https://support.apple.com/fr-fr/102445">Lire ce qu’en dit Apple</a></p>
+</section>
+
+<section class="band wrap faq" id="questions" style="border-top:1px solid var(--line)">
+<h2>Avant de demander</h2>
+<dl>
+<div id="download" data-soon><dt>Quand est-ce que je peux la télécharger ?</dt><dd>Très bientôt, sous forme de fichier DMG. Le bouton de cette page deviendra un téléchargement quand il sera prêt.</dd></div>
+<div><dt>C’est vraiment gratuit ?</dt><dd>Oui. Pas de compte, pas d’abonnement. La reconnaissance tourne sur ton Mac, donc tes dictées ne nous coûtent rien.</dd></div>
+<div><dt>Ça marche sur mon Mac ?</dt><dd>Il faut une puce Apple (M1 ou plus récente) et macOS 26 ou plus récent. Les Mac Intel ne sont pas pris en charge.</dd></div>
+<div><dt>Quelles langues je peux parler ?</dt><dd>Celles qu’Apple propose pour la transcription sur l’appareil ; tu choisis la tienne dans les Réglages. Le retrait des hésitations et les commandes vocales ne marchent qu’en français et en anglais.</dd></div>
+<div><dt>Il faut internet ?</dt><dd>Une seule fois par langue, si ton Mac n’a pas encore le modèle vocal d’Apple. Ensuite, la dictée marche hors ligne.</dd></div>
+<div><dt>Pourquoi deux autorisations ?</dt><dd>Le micro, pour t’entendre. L’accessibilité, pour détecter ta touche et écrire dans tes autres applis.</dd></div>
+<div><dt>Et sur Windows ?</dt><dd>Pas pour l’instant. Blabkey commence sur Mac.</dd></div>
+</dl>
+</section>
+
+<section class="band wrap" id="code" style="border-top:1px solid var(--line)">
+<h2>Vérifie par toi-même.</h2>
+<p class="lead" style="margin-block:24px 32px">Le code de Blabkey est public. Lis-le, vérifie que ta voix ne part nulle part, ou compile l’appli toi-même.</p>
+<a class="btn line" href="https://github.com/MrJ23-pro/blabkey">Voir le code</a>
+</section>
+
+<section class="band invert"><div class="wrap end">
+<h2>Repose tes doigts.</h2>
+<a class="btn" href="#download" data-get="Télécharger pour Mac">Bientôt disponible sur Mac</a>
+<span class="logo big" aria-hidden="true"></span>
+</div></section>
+</main>
+<footer><div class="wrap">
+<p>Blabkey est un projet indépendant, sans lien avec Apple. Mac et macOS sont des marques d’Apple Inc.</p>
+<a href="../index.html" hreflang="en" lang="en">English version</a>
+</div></footer>
+<script type="application/json" id="text">{"demo":[["On se voit mardi, non pardon, mercredi matin.","On se voit mercredi matin."],["Je voudrais, euh, partir demain.","Je voudrais partir demain."],["Est-ce que tu, est-ce que tu peux venir ?","Est-ce que tu peux venir ?"]]}</script>
+<script src="../app.js"></script>
+</body>
+</html>
