@@ -1,0 +1,12 @@
+OUVRIR @APP@ LA PREMIÈRE FOIS
+
+Il faut un Mac avec une puce Apple (M1 ou plus récent) et macOS 26 ou plus récent.
+
+1. Glisse @APP@ dans le dossier Applications.
+2. Ouvre @APP@ depuis Applications. macOS affiche un avertissement : clique sur « Terminé », pas sur « Placer dans la corbeille ».
+3. Ouvre Réglages Système, puis Confidentialité et sécurité. Descends jusqu'à Sécurité et clique sur « Ouvrir quand même » à côté de @APP@. Ce bouton reste affiché environ une heure après l'étape 2.
+4. Clique encore sur « Ouvrir quand même », puis entre le mot de passe du Mac ou utilise Touch ID.
+5. Dans @APP@, autorise le micro et l'accessibilité, puis télécharge ta langue.
+
+Pourquoi cet avertissement ? @APP@ est gratuite et n'a pas été vérifiée par Apple : cette vérification demande un compte de développeur payant.
+Les étapes 2 à 4 ne sont à faire qu'une fois par version.
